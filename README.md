@@ -50,3 +50,4 @@ curl -X POST http://localhost:8080/kafka/send \
 #### 3. Verify the Result
 
 Check the program's output to verify that the producer and consumer are running correctly.
+<img width="1836" height="575" alt="image" src="https://github.com/user-attachments/assets/42534e52-d3f0-4974-b87e-0cf0917e44ab" />
